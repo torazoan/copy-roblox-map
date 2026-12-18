@@ -1,3 +1,3 @@
 # copy-roblox-map
 
-Kumpulan file map Roblox (`.rbxl`).
+Roblox map files (`.rbxl`).
